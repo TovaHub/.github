@@ -1,47 +1,19 @@
 # TovaHub
 
-We offer self-managed Linux VPS hosting. You can fund your team's USD balance with USDC or USDT on supported networks. Standard email signup doesn't ask for your legal name or an ID upload.
+We build tools for people who run their own software. We also offer self-managed Linux hosting.
 
-### Can I check prices before creating a TovaHub account?
+We think you should be able to see how a tool works before you trust it with your project. You can inspect the source and try both tools below without a TovaHub account.
 
-Yes. [View prices, stock and deposit networks](https://tovahub.com/pricing/) in your browser. Choose a region and billing term. If you only need one month, select **1 month** and compare the total due. A lower monthly average can require paying for a full year or two upfront.
+### [Restore Check](https://github.com/TovaHub/skills/tree/main/skills/restore-check)
 
-[日本語](https://tovahub.com/ja/pricing/) · [한국어](https://tovahub.com/ko/pricing/) · [繁體中文](https://tovahub.com/zh-TW/pricing/) · [Español](https://tovahub.com/es/pricing/)
+A restored file can have the right name and size and still contain the wrong data. Restore Check compares a restored folder with a reference copy, file by file. It runs offline on your machine and works with any hosting provider.
 
-Open **Supported USDC and USDT deposit networks**. Check the row for the token you hold. A network listed for USDC may be missing from the USDT row. If your wallet or exchange doesn’t offer a matching pair, don’t send funds.
+Even if every file matches, there’s one more check worth doing. Start the app in a test environment and see if it can read the restored data.
 
-### Can I check the same details in Codex?
+### [VPS Budget](https://github.com/TovaHub/skills/tree/main/skills/tovahub-vps-budget)
 
-If you use [Codex CLI](https://developers.openai.com/codex/mcp/), add this block once to your user-level `config.toml` and start a new session. It enables just two public queries for this connection. Neither needs a TovaHub token.
+A low monthly rate can mean paying for a year upfront. VPS Budget checks whether the full term of a TovaHub plan fits what you can spend today. It can also check which networks we accept for USDC and USDT deposits.
 
-```toml
-[mcp_servers.tovahub_catalog]
-url = "https://tovahub.com/mcp"
-enabled_tools = ["list_vps_plans", "get_deposit_options"]
-```
+Found a problem? [Open an issue](https://github.com/TovaHub/skills/issues) with a small example we can reproduce. Please use sample data.
 
-Try asking:
-
-> I have USDC on Base. Using only tovahub_catalog, find an in-stock EU plan with 4 vCPUs and 8 GB RAM. What is the listed one-month price? Is USDC on Base currently available for deposits? If either check fails, say which one.
-
-In the raw response, `periods[].usdAmount` is the full term in cents. For example, `"2500"` would mean $25.00 for the entire term. For deposits, check that the network is available and lists your token. Always get your deposit address from Billing. Don’t use a token contract or mint address as the recipient.
-
-### My transfer is confirmed. Where's my server?
-
-A confirmed transfer doesn't automatically create a VPS.
-
-1. Check whether the deposit has been credited to the right team's USD balance.
-2. Open that team's order history. If an order is pending, don't place it again.
-3. If the funds are available and you haven't placed an order yet, choose a plan and check the full price for the term before you confirm.
-
-If you're unsure whether a payment or order went through, check its status before trying again.
-
-[Check the network, full price and steps to place an order](https://tovahub.com/guides/usdc-vps-buying-checklist/)
-
-### My remote MCP server returns HTTP 200. Why can't I see any tools?
-
-Check the response body. A login page can return 200, and so can a JSON-RPC error. Look for a successful response to `initialize` before debugging tool discovery.
-
-[Run the endpoint check and compare your response](https://tovahub.com/guides/remote-mcp-endpoint-preflight/)
-
-[Subscribe to TovaHub Guides via RSS](https://tovahub.com/guides.xml)
+[Website](https://tovahub.com/) · [API docs](https://tovahub.com/docs/) · [MCP guide](https://tovahub.com/mcp-guide/) · [Technical guides](https://tovahub.com/guides/)
