@@ -4,7 +4,15 @@ We offer self-managed Linux VPS hosting. You can fund your team's USD balance wi
 
 ### Can I check prices before creating a TovaHub account?
 
-Yes. If you use [Codex CLI](https://developers.openai.com/codex/mcp/), add this block once to your user-level `config.toml` and start a new session. It enables just two public queries for this connection. Neither needs a TovaHub token.
+Yes. [View prices, stock and deposit networks](https://tovahub.com/pricing/) in your browser. Choose a region and billing term. If you only need one month, select **1 month** and compare the total due. A lower monthly average can require paying for a full year or two upfront.
+
+[日本語](https://tovahub.com/ja/pricing/) · [한국어](https://tovahub.com/ko/pricing/) · [繁體中文](https://tovahub.com/zh-TW/pricing/) · [Español](https://tovahub.com/es/pricing/)
+
+Open **Supported USDC and USDT deposit networks**. Check the row for the token you hold. A network listed for USDC may be missing from the USDT row. If your wallet or exchange doesn’t offer a matching pair, don’t send funds.
+
+### Can I check the same details in Codex?
+
+If you use [Codex CLI](https://developers.openai.com/codex/mcp/), add this block once to your user-level `config.toml` and start a new session. It enables just two public queries for this connection. Neither needs a TovaHub token.
 
 ```toml
 [mcp_servers.tovahub_catalog]
@@ -16,9 +24,7 @@ Try asking:
 
 > I have USDC on Base. Using only tovahub_catalog, find an in-stock EU plan with 4 vCPUs and 8 GB RAM. What is the listed one-month price? Is USDC on Base currently available for deposits? If either check fails, say which one.
 
-Use the one-month total. The lowest monthly average may require a longer commitment. In the raw response, `periods[].usdAmount` is the full term in cents. For example, `"2500"` would mean $25.00 for the entire term. For deposits, check that the network is available and lists your token. Always get your deposit address from Billing. Don’t use a token contract or mint address as the recipient.
-
-[Check live prices and stock in your browser](https://tovahub.com/pricing/)
+In the raw response, `periods[].usdAmount` is the full term in cents. For example, `"2500"` would mean $25.00 for the entire term. For deposits, check that the network is available and lists your token. Always get your deposit address from Billing. Don’t use a token contract or mint address as the recipient.
 
 ### My transfer is confirmed. Where's my server?
 
