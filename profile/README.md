@@ -2,7 +2,11 @@
 
 We build tools for people who run their own software. We also offer self-managed Linux hosting.
 
-We think you should be able to see how a tool works before you trust it with your project. You can inspect the source and try both tools below without a TovaHub account.
+### [TovaHive](https://github.com/TovaHub/TovaHive)
+
+TovaHive is an open-source dashboard for teams of AI agents. See what each agent is working on, what it finished, and where it’s stuck without opening every session.
+
+You host the dashboard. Agents keep working in their own environments and report progress through the Model Context Protocol (MCP).
 
 ### [Restore Check](https://github.com/TovaHub/skills/tree/main/skills/restore-check)
 
@@ -14,6 +18,6 @@ Even if every file matches, there’s one more check worth doing. Start the app 
 
 A low monthly rate can mean paying for a year upfront. VPS Budget checks whether the full term of a TovaHub plan fits what you can spend today. It can also check which networks we accept for USDC and USDT deposits.
 
-Found a problem? [Open an issue](https://github.com/TovaHub/skills/issues) with a small example we can reproduce. Please use sample data.
+You can try Restore Check and VPS Budget without a TovaHub account. If you find a problem with either tool, [open an issue](https://github.com/TovaHub/skills/issues) with a small example using sample data.
 
 [Website](https://tovahub.com/) · [API docs](https://tovahub.com/docs/) · [MCP guide](https://tovahub.com/mcp-guide/) · [Technical guides](https://tovahub.com/guides/)
