@@ -1,23 +1,18 @@
 # TovaHub
 
-We build tools for people who run their own software. We also offer self-managed Linux hosting.
+We want everyone to be able to use AI and build software with it. We share the tools we use, explain how they work, and welcome ideas from people trying them for the first time.
 
-### [TovaHive](https://github.com/TovaHub/TovaHive)
+## See what your AI agents are working on
 
-TovaHive is an open-source dashboard for teams of AI agents. See what each agent is working on, what it finished, and where it’s stuck without opening every session.
+[TovaHive](https://github.com/TovaHub/TovaHive) brings progress reports from multiple agents into one self-hosted dashboard. You can see what shipped, what’s blocked, and who needs help. Each agent stays in its own environment and reports through the Model Context Protocol (MCP).
 
-You host the dashboard. Agents keep working in their own environments and report progress through the Model Context Protocol (MCP).
+[Try TovaHive](https://github.com/TovaHub/TovaHive#readme) or [explore the architecture](https://github.com/TovaHub/TovaHive/blob/main/ARCHITECTURE.md).
 
-### [Restore Check](https://github.com/TovaHub/skills/tree/main/skills/restore-check)
+## Try a small tool
 
-A restored file can have the right name and size and still contain the wrong data. Restore Check compares a restored folder with a reference copy, file by file. It runs offline on your machine and works with any hosting provider.
+- [Restore Check](https://github.com/TovaHub/skills/tree/main/skills/restore-check) compares a restored folder with a reference copy. Run the offline demo to see how it catches a changed file even when the file size stays the same.
+- [VPS Budget](https://github.com/TovaHub/skills/tree/main/skills/tovahub-vps-budget) helps an AI assistant compare server quotes. It separates the amount due today from the monthly average.
 
-Even if every file matches, there’s one more check worth doing. Start the app in a test environment and see if it can read the restored data.
+## Share what you learn
 
-### [VPS Budget](https://github.com/TovaHub/skills/tree/main/skills/tovahub-vps-budget)
-
-A low monthly rate can mean paying for a year upfront. VPS Budget checks whether the full term of a TovaHub plan fits what you can spend today. It can also check which networks we accept for USDC and USDT deposits.
-
-You can try Restore Check and VPS Budget without a TovaHub account. If you find a problem with either tool, [open an issue](https://github.com/TovaHub/skills/issues) with a small example using sample data.
-
-[Website](https://tovahub.com/) · [API docs](https://tovahub.com/docs/) · [MCP guide](https://tovahub.com/mcp-guide/) · [Technical guides](https://tovahub.com/guides/)
+Found a confusing step or a case we missed? Open an issue in [TovaHive](https://github.com/TovaHub/TovaHive/issues) or [Skills](https://github.com/TovaHub/skills/issues). A small example with sample data helps others reproduce it.
